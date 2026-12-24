@@ -980,18 +980,6 @@
       color: var(--accent)
     }
 
-    .pub-thumb-text {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 110px;
-      font-family: var(--serif);
-      font-size: 1.6rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-bg)
-    }
-
     .svc-list {
       list-style: none;
       display: flex;
@@ -1433,7 +1421,8 @@
           <span class="news-date">Dec 2026</span>
           <div class="news-text">
             <span class="badge badge-paper">PAPER</span>
-            <strong>"DASH: Deception-Augmented Human-Machine Teaming"</strong> was accepted at <strong>AAMAS 2027</strong>.
+            <strong>"DASH: Deception-Augmented Shared Mental Model for a Human-Machine Teaming System"</strong> was accepted to
+            the <strong>Findings of AAMAS 2027</strong>.
           </div>
         </div>
 
@@ -1624,14 +1613,58 @@
         <div class="pub-year-label">2027</div>
         <div class="pub-list">
           <div class="pub-card">
-            <div class="pub-thumb pub-thumb-text" aria-hidden="true">DASH</div>
+            <div class="pub-thumb"><img src="images/dash_fig.png" alt="DASH framework overview"></div>
             <div>
-              <span class="pub-vb">AAMAS 2027</span>
-              <div class="pub-title">DASH: Deception-Augmented Human-Machine Teaming</div>
+              <span class="pub-vb">AAMAS 2027 Findings</span>
+              <div class="pub-title">DASH: Deception-Augmented Shared Mental Model for a Human-Machine Teaming System</div>
               <div class="pub-authors">
-                <a href="https://scholar.google.com/citations?hl=en&user=IRzw11MAAAAJ"><span class="me">Dawood Wasif</span></a> et al.
+                <a href="https://scholar.google.com/citations?hl=en&user=IRzw11MAAAAJ"><span class="me">Dawood Wasif</span></a>,
+                Zelin Wan,
+                Han Jun Yoon,
+                <a href="https://www.linkedin.com/in/nithin-alluru">Nithin Alluru</a>,
+                <a href="https://scholar.google.com/citations?hl=en&user=mTH2O1UAAAAJ">Terrence J. Moore</a>,
+                <a href="https://sciprofiles.com/profile/3224404">Frederica Free-Nelson</a>,
+                <a href="https://sites.google.com/kentech.ac.kr/seunghyunyoon/">Seunghyun Yoon</a>,
+                <a href="https://hlim.kentech.ac.kr/wiki/pmwiki.php?n=People.HyukLim">Hyuk Lim</a>,
+                <a href="https://www.cyber.uq.edu.au/research-topics/autonomous-vehicle-security">Dan Dongseong Kim</a>,
+                <a href="https://website.cs.vt.edu/people/faculty/jin-hee-cho.html">Jin-Hee Cho</a>
               </div>
-              <div class="pub-desc">Accepted for publication. Paper and code links will follow.</div>
+              <div class="pub-desc">Deceptive bait-task audits, dynamic trust, and shared mental models that contain
+                compromised members of human-machine teams while preserving mission performance.</div>
+              <div class="pub-actions">
+                <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
+                <button class="pub-action" onclick="toggleBibtex(this)">BibTeX</button>
+              </div>
+
+              <div class="pub-extra abstract-box">
+                Human-machine teams that pool observations in a shared mental model (SMM) are exposed to
+                insiders: one compromised sensor, model, or analyst can corrupt what every other member
+                acts on. We present DASH, a command-center protocol that couples SMM-based coordination
+                with cyber deception. Bait tasks, whose answers the command center already knows, are
+                interleaved with mission tasks and act as covert integrity audits. A single trust score
+                per member schedules the audits, orders the AI agent’s work queue, gates information
+                sharing, and triggers role-specific recovery. We evaluate DASH in a simulated
+                surveillance team of three unmanned ground vehicles (UGVs), an evidential image
+                classifier, and a simulated analyst under persistent output-corruption attacks, against
+                three ablations and three trust-driven audit policies inspired by game-theoretic and
+                multi-agent defenses. At an attack rate of 0.4, DASH completes 74% of missions against
+                60% for the strongest comparator, and it retains 85% of its attack-free success at the
+                maximum attack rate, with the lowest AI-agent and analyst compromise. It is not best on
+                every channel: a randomized policy with an audit floor keeps fewer UGVs compromised
+                (0.43 against 0.72). A renewal model explains both outcomes through the per-mission
+                audit probability that each policy gives a compromised member, matches the measured
+                recovery rates, and yields design rules for the trust threshold and for audit floors. We
+                state the simulator’s assumptions, including perfectly diagnostic baits, explicitly.
+              </div>
+
+              <div class="pub-extra bibtex-box">
+                <pre>@inproceedings{wasif2027dash,
+  title={DASH: Deception-Augmented Shared Mental Model for a Human-Machine Teaming System},
+  author={Wasif, Dawood and Wan, Zelin and Yoon, Han Jun and Alluru, Nithin and Moore, Terrence J. and Free-Nelson, Frederica and Yoon, Seunghyun and Lim, Hyuk and Kim, Dan Dongseong and Cho, Jin-Hee},
+  booktitle={Findings of the International Conference on Autonomous Agents and Multiagent Systems (AAMAS)},
+  year={2027}
+}</pre>
+              </div>
             </div>
           </div>
         </div>
