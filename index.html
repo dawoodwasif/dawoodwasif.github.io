@@ -1,14 +1,18 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8">
+  <script>
+    // Dark is the default; honor a visitor's saved choice of light before first paint.
+    try { if (localStorage.getItem('theme') === 'light') document.documentElement.removeAttribute('data-theme'); } catch (e) { }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dawood Wasif | PhD Researcher, Virginia Tech</title>
+  <title>Dawood Wasif | PhD Candidate, Virginia Tech</title>
   <meta name="description"
-    content="Dawood Wasif | PhD student at Virginia Tech researching trustworthy AI, federated learning, and human-in-the-loop RL.">
+    content="Dawood Wasif | PhD candidate at Virginia Tech researching Responsible AI across foundation models, LLMs/VLMs, and AI agents.">
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>ðŸ”¬</text></svg>">
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔬</text></svg>">
   <link
     href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet">
@@ -976,6 +980,18 @@
       color: var(--accent)
     }
 
+    .pub-thumb-text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 110px;
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-bg)
+    }
+
     .svc-list {
       list-style: none;
       display: flex;
@@ -1312,41 +1328,44 @@
     </div>
   </nav>
 
-  <!-- â•â•â•â•â•â•â•â•â•â• HOME â•â•â•â•â•â•â•â•â•â• -->
+  <!-- HOME -->
   <div class="page active" id="page-home">
     <header class="hero">
       <div class="hero-text anim">
         <p class="about-label">About Me</p>
         <h1>Dawood Wasif<span class="dot"></span></h1>
-        <p class="hero-sub">PhD Researcher at <strong>Virginia Tech</strong></p>
+        <p class="hero-sub">PhD Candidate at <strong>Virginia Tech</strong></p>
         <p class="hero-bio">
-          I am a third-year Computer Science PhD student at <a href="https://vt.edu/">Virginia Tech</a>, working in the
-          <a href="https://people.cs.vt.edu/jicho/index.html">Trustworthy Cyberspace Lab</a>. My research addresses a
-          core challenge in modern machine learning: how to build systems that are simultaneously <strong>private, fair,
-            and high-performing</strong> when deployed in safety-critical environments. I develop principled methods at
-          the intersection of <strong>federated learning</strong>, <strong>human-in-the-loop reinforcement
-            learning</strong>, and <strong>multi-agent LLM systems</strong>. On the applied side, I design and evaluate
-          these frameworks in domains where failures carry real consequences: <strong>autonomous vehicles</strong>,
-          <strong>UAV/UGV swarm coordination</strong>, and <strong>cloud infrastructure automation</strong>.
+          I am a Computer Science Ph.D. candidate at <a href="https://vt.edu/">Virginia Tech</a>, working in the
+          <a href="https://people.cs.vt.edu/jicho/index.html">Trustworthy Cyberspace Lab</a> under the supervision of
+          <a href="https://scholar.google.com/citations?hl=en&user=wToVkEUAAAAJ">Dr. Jin-Hee Cho</a>. My research focuses
+          on Responsible AI across the autonomy spectrum, encompassing foundation models, large language and
+          vision-language models (LLMs/VLMs), and AI agents. My overarching goal is to develop intelligent systems that
+          are reliable, safe, fair, and capable of reasoning, acting, and collaborating responsibly in complex
+          environments.
         </p>
         <p class="hero-bio">
-          I have had the opportunity to learn from and work alongside outstanding researchers, such as <a
-            href="https://scholar.google.com/citations?hl=en&user=wToVkEUAAAAJ">Dr. Jin-Hee Cho</a>, <a
-            href="https://scholar.google.com/citations?hl=en&user=TJI8JW0AAAAJ">Dr. Chang-Tien Lu</a>, <a
-            href="https://scholar.google.com/citations?hl=en&user=LoXnMOIAAAAJ&view_op=list_works&sortby=pubdate">Dr.
-            Chandan K. Reddy</a>, and <a href="https://scholar.google.com/citations?hl=en&user=mTH2O1UAAAAJ">Dr.
-            Terrence J. Moore</a>. My recent work has been accepted at top venues including <strong>ICML, ICLR, AAAI/ACM
-            AIES, and FAccT</strong>. Beyond research, I completed my summer internship with <a
-            href="https://www.idtech.com/hq-summer-camps">iD Tech @ Amazon HQ2 (Arlington)</a> in Summer 2025, and I
-          joined <a href="https://careers.rivian.com/students">Rivian</a> in May 2026 as a <strong>Machine Learning
-            Engineering Intern</strong>.
+          My research spans autonomous decision-making, adaptive AI oversight, human–AI teaming, and multi-agent systems,
+          drawing upon reinforcement learning, federated learning, and trustworthy machine learning. I am particularly
+          interested in bridging foundational AI research with real-world applications across autonomous vehicles,
+          cybersecurity, robotic coordination, intelligent infrastructure automation, and online platform safety.
         </p>
         <p class="hero-bio">
-          Prior to Virginia Tech, I held a <strong>DAAD Research Fellowship</strong> at the <a
-            href="https://www.tum.de/en/">Technical University of Munich (TUM)</a>, where I worked on uncertainty
-          quantification for remote sensing under <a
-            href="https://scholar.google.com/citations?user=CNakdIgAAAAJ&hl=en">Prof. Xiaoxiang Zhu</a>. I received my
-          BS in Computer Science from <a href="https://nust.edu.pk/">NUST</a>, Pakistan.
+          My research has been accepted at leading conferences, including ICML, ICLR, AAMAS, AAAI/ACM AIES, and ACM FAccT.
+          I have also been recognized as an ICML Gold Reviewer and a NeurIPS Top Reviewer for my contributions to the
+          research community.
+        </p>
+        <p class="hero-bio">
+          In Summer 2026, I worked as a Machine Learning Engineering Intern at <a href="https://rivian.com/">Rivian</a>,
+          where I developed agentic AI systems for automated vehicle fault diagnosis, integrating large-scale data
+          pipelines with intelligent reasoning and cross-model verification.
+        </p>
+        <p class="hero-bio">
+          Prior to Virginia Tech, I held a DAAD Research Fellowship at the <a href="https://www.tum.de/en/">Technical
+            University of Munich (TUM)</a>, where I conducted research on uncertainty quantification for remote sensing
+          under <a href="https://scholar.google.com/citations?user=CNakdIgAAAAJ&hl=en">Prof. Xiaoxiang Zhu</a>. I received
+          my B.S. in Computer Science from the <a href="https://nust.edu.pk/">National University of Sciences and
+            Technology (NUST)</a>, Pakistan.
         </p>
 
         <div class="hero-links">
@@ -1355,7 +1374,7 @@
               <rect x="2" y="4" width="20" height="16" rx="2" />
               <path d="M22 4L12 13 2 4" />
             </svg>Email</a>
-          <a class="hero-link" href="data/Dawood_Wasif_April_Resume.pdf"><svg viewBox="0 0 24 24" fill="none"
+          <a class="hero-link" href="data/Dawood_Wasif_CV.pdf"><svg viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2">
               <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
               <polyline points="14 2 14 8 20 8" />
@@ -1386,19 +1405,19 @@
     <div class="highlights-bar anim d2">
       <div class="highlights-inner">
         <div class="highlight-card">
-          <div class="hl-number">9+</div>
+          <div class="hl-number">10+</div>
           <div class="hl-label">Publications</div>
         </div>
         <div class="highlight-card">
-          <div class="hl-number">4</div>
+          <div class="hl-number">5</div>
           <div class="hl-label">Top-Tier Venues</div>
         </div>
         <div class="highlight-card">
-          <div class="hl-number">4</div>
-          <div class="hl-label">Invited Talks</div>
+          <div class="hl-number">5</div>
+          <div class="hl-label">Talks &amp; Lectures</div>
         </div>
         <div class="highlight-card">
-          <div class="hl-number">6+</div>
+          <div class="hl-number">10+</div>
           <div class="hl-label">Reviewer Roles</div>
         </div>
       </div>
@@ -1409,6 +1428,48 @@
       <p class="s-sub">Recent papers, talks, publications, and research milestones</p>
       <div class="s-divider"></div>
       <div class="news-grid">
+
+        <div class="news-entry">
+          <span class="news-date">Dec 2026</span>
+          <div class="news-text">
+            <span class="badge badge-paper">PAPER</span>
+            <strong>"DASH: Deception-Augmented Human-Machine Teaming"</strong> was accepted at <strong>AAMAS 2027</strong>.
+          </div>
+        </div>
+
+        <div class="news-entry">
+          <span class="news-date">Dec 2026</span>
+          <div class="news-text">
+            <span class="badge badge-award">AWARD</span>
+            Received the <strong>Outstanding Teaching Award</strong> from the <strong>Virginia Tech Institute for Advanced
+              Computing</strong>.
+          </div>
+        </div>
+
+        <div class="news-entry">
+          <span class="news-date">Nov 2026</span>
+          <div class="news-text">
+            <span class="badge badge-talk">TALK</span>
+            Gave a guest lecture, <strong>"Federated Learning Security: Fairness, Privacy, and Utility
+              Trade-offs,"</strong> for <strong>CS/ECE 5584 Network Security</strong> at Virginia Tech.
+          </div>
+        </div>
+
+        <div class="news-entry">
+          <span class="news-date">Nov 2026</span>
+          <div class="news-text">
+            <span class="badge badge-award">AWARD</span>
+            Recognized as a <strong>NeurIPS 2026 Top Reviewer</strong>.
+          </div>
+        </div>
+
+        <div class="news-entry">
+          <span class="news-date">Oct 2026</span>
+          <div class="news-text">
+            <span class="badge badge-award">MILESTONE</span>
+            Passed my <strong>PhD preliminary exam</strong> and advanced to <strong>PhD candidacy</strong>.
+          </div>
+        </div>
 
         <div class="news-entry">
           <span class="news-date">May 2026</span>
@@ -1443,7 +1504,7 @@
             <span class="badge badge-paper">PAPER</span>
             Two papers were accepted at <strong>USENIX VehicleSec 2026</strong>: <strong>"SHIELD: Secure Human-Machine
               Interaction with Evidential Learning and Dynamic Trust for Drone Swarm Control"</strong> and
-            <strong>"Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous
+            <strong>"RAIL: Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous
               Vehicles"</strong>.
           </div>
         </div>
@@ -1511,11 +1572,11 @@
         </div>
 
         <div class="news-entry">
-          <span class="news-date">Jun 2024</span>
+          <span class="news-date">Dec 2024</span>
           <div class="news-text">
             <span class="badge badge-paper">PAPER</span>
-            Released <strong>"How Certain Are Uncertainty Estimates? A Benchmark and New Evaluation Framework for Earth
-              Observation Semantic Segmentation"</strong> in collaboration with <strong>Technical University of
+            Released <strong>"How Certain are Uncertainty Estimates? Three Novel Earth Observation Datasets for
+              Benchmarking Uncertainty Quantification in Machine Learning"</strong> in collaboration with <strong>Technical University of
               Munich</strong> and the <strong>University of Bristol</strong>, now available on <a
               href="https://arxiv.org/abs/2412.06451">arXiv</a>.
           </div>
@@ -1555,9 +1616,26 @@
   <div class="page" id="page-publications">
     <div class="page-wrap">
       <h2 class="s-title anim">Publications</h2>
-      <p class="pub-intro anim d1">My research investigates how to build ML systems that are simultaneously private,
-        fair, and performant. I focus on federated learning, human-in-the-loop RL, and multi-agent architectures, with
-        deployments in autonomous driving, drone swarms, and cloud infrastructure.</p>
+      <p class="pub-intro anim d1">My research focuses on Responsible AI across the autonomy spectrum, from foundation
+        models to AI agents. I draw on reinforcement learning, federated learning, and trustworthy machine learning, with
+        applications in autonomous vehicles, cybersecurity, robotic coordination, and infrastructure automation.</p>
+
+      <div class="pub-year-group anim d2">
+        <div class="pub-year-label">2027</div>
+        <div class="pub-list">
+          <div class="pub-card">
+            <div class="pub-thumb pub-thumb-text" aria-hidden="true">DASH</div>
+            <div>
+              <span class="pub-vb">AAMAS 2027</span>
+              <div class="pub-title">DASH: Deception-Augmented Human-Machine Teaming</div>
+              <div class="pub-authors">
+                <a href="https://scholar.google.com/citations?hl=en&user=IRzw11MAAAAJ"><span class="me">Dawood Wasif</span></a> et al.
+              </div>
+              <div class="pub-desc">Accepted for publication. Paper and code links will follow.</div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <div class="pub-year-group anim d2">
         <div class="pub-year-label">2026</div>
@@ -1568,7 +1646,7 @@
             <div>
               <span class="pub-vb">ICML 2026</span>
               <div class="pub-title">
-                <a href="#">Explainable Federated Learning via Global-Local Attribution Alignment</a>
+                <a href="https://openreview.net/forum?id=gicCGXeG2P">Explainable Federated Learning via Global-Local Attribution Alignment</a>
               </div>
               <div class="pub-authors">
                 <a href="https://scholar.google.com/citations?hl=en&user=IRzw11MAAAAJ"><span class="me">Dawood
@@ -1580,7 +1658,7 @@
               <div class="pub-desc">Aligning global and local attribution maps for interpretable federated models
                 without compromising privacy or utility.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="#" target="_blank">Website</a>
+                <a class="pub-action" href="https://dawoodwasif.github.io/xFedAlign/" target="_blank">Website</a>
                 <a class="pub-action" href="https://openreview.net/pdf?id=gicCGXeG2P" target="_blank">Paper</a>
                 <a class="pub-action" href="https://github.com/dawoodwasif/xFedAlign" target="_blank">Code</a>
                 <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
@@ -1675,7 +1753,7 @@
             <div>
               <span class="pub-vb">ACM FAccT 2026</span>
               <div class="pub-title">
-                <a href="#">Toward Individual Fairness Without Centralized Data: Selective Counterfactual Consistency
+                <a href="https://arxiv.org/abs/2605.07117">Toward Individual Fairness Without Centralized Data: Selective Counterfactual Consistency
                   for Vertical Federated Learning</a>
               </div>
               <div class="pub-authors">
@@ -1734,7 +1812,7 @@
             <div>
               <span class="pub-vb">USENIX VehicleSec 2026</span>
               <div class="pub-title">
-                <a href="#">SHIELD: Secure Human-Machine Interaction with Evidential Learning and Dynamic Trust for
+                <a href="https://www.usenix.org/conference/vehiclesec26/presentation/wasif-shield">SHIELD: Secure Human-Machine Interaction with Evidential Learning and Dynamic Trust for
                   Drone Swarm Control</a>
               </div>
               <div class="pub-authors">
@@ -1750,8 +1828,7 @@
               <div class="pub-desc">Trust-calibrated human-machine teaming in multi-drone operations via evidential deep
                 learning.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="https://dawoodwasif.github.io/SHIELD/" target="_blank">Website</a>
-                <a class="pub-action" href="https://arxiv.org/pdf/2605.07117v1" target="_blank">Paper</a>
+                <a class="pub-action" href="https://www.usenix.org/system/files/vehiclesec26-wasif-shield.pdf" target="_blank">Paper</a>
                 <a class="pub-action" href="https://github.com/dawoodwasif/SHIELD" target="_blank">Code</a>
                 <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
                 <button class="pub-action" onclick="toggleBibtex(this)">BibTeX</button>
@@ -1780,9 +1857,9 @@
                 <pre>@inproceedings{wasif2026shield,
   title={SHIELD: Secure Human-Machine Interaction with Evidential Learning and Dynamic Trust for Drone Swarm Control},
   author={Wasif, Dawood and Moore, Terrence J. and Yoon, Seunghyun and Lim, Hyuk and Kim, Dan and Nelson, Frederica F. and Cho, Jin-Hee},
-  booktitle={Proceedings of the USENIX Workshop on Autonomous Systems Security},
+  booktitle={Proceedings of the 4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec)},
   year={2026},
-  url={https://arxiv.org/pdf/2605.07117v1}
+  url={https://www.usenix.org/conference/vehiclesec26/presentation/wasif-shield}
 }</pre>
               </div>
             </div>
@@ -1793,7 +1870,7 @@
             <div>
               <span class="pub-vb">USENIX VehicleSec 2026</span>
               <div class="pub-title">
-                <a href="#">Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous
+                <a href="https://www.usenix.org/conference/vehiclesec26/presentation/wasif-rail">RAIL: Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous
                   Vehicles</a>
               </div>
               <div class="pub-authors">
@@ -1809,8 +1886,7 @@
               <div class="pub-desc">Dynamic autonomy adjustment based on threat assessment and driver trust in AV
                 scenarios.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="#" target="_blank">Website</a>
-                <a class="pub-action" href="https://arxiv.org/pdf/2601.11781" target="_blank">Paper</a>
+                <a class="pub-action" href="https://www.usenix.org/system/files/vehiclesec26-wasif-rail.pdf" target="_blank">Paper</a>
                 <a class="pub-action" href="https://github.com/dawoodwasif/RAIL" target="_blank">Code</a>
                 <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
                 <button class="pub-action" onclick="toggleBibtex(this)">BibTeX</button>
@@ -1836,10 +1912,11 @@
 
               <div class="pub-extra bibtex-box">
                 <pre>@inproceedings{wasif2026rail,
-  title={Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous Vehicles},
+  title={RAIL: Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous Vehicles},
   author={Wasif, Dawood and Moore, Terrence J. and Yoon, Seunghyun and Lim, Hyuk and Kim, Dan and Nelson, Frederica F. and Cho, Jin-Hee},
-  booktitle={Proceedings of the USENIX Workshop on Autonomous Systems Security},
-  year={2026}
+  booktitle={Proceedings of the 4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec)},
+  year={2026},
+  url={https://www.usenix.org/conference/vehiclesec26/presentation/wasif-rail}
 }</pre>
               </div>
             </div>
@@ -1850,7 +1927,7 @@
             <div>
               <span class="pub-vb">CLOUD COMPUTING 2026</span>
               <div class="pub-title">
-                <a href="#">Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code</a>
+                <a href="https://arxiv.org/abs/2510.03902">Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code</a>
               </div>
               <div class="pub-authors">
                 <a href="https://scholar.google.com/citations?hl=en&user=aZeGUTwAAAAJ">Rana Nameer Hussain Khan</a>,
@@ -1862,7 +1939,6 @@
               <div class="pub-desc">Automated, policy-compliant IaC generation with self-verification via multi-agent
                 LLM pipelines.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="#" target="_blank">Website</a>
                 <a class="pub-action" href="https://arxiv.org/pdf/2510.03902" target="_blank">Paper</a>
                 <a class="pub-action" href="https://zenodo.org/records/17117489" target="_blank">Code</a>
                 <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
@@ -1918,7 +1994,6 @@
               <div class="pub-desc">Systematic study of context-dependent privacy-fairness-accuracy trade-offs in
                 federated learning systems.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="#" target="_blank">Website</a>
                 <a class="pub-action" href="https://doi.org/10.1609/aies.v8i3.36746" target="_blank">Paper</a>
                 <a class="pub-action" href="https://github.com/dawoodwasif/Privacy_vs_Fairness_vs_Accuracy"
                   target="_blank">Code</a>
@@ -1972,11 +2047,9 @@
               <div class="pub-desc">Synthetic dataset from 3D mesh models for benchmarking semantic segmentation and
                 uncertainty quantification.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="#" target="_blank">Website</a>
                 <a class="pub-action"
                   href="https://2023.ieeeigarss.org/Papers/Uploads/FinalPapers/PaperNum/5157/20230531045405_551122_5157.pdf"
                   target="_blank">Paper</a>
-                <a class="pub-action" href="#" target="_blank">Code</a>
                 <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
                 <button class="pub-action" onclick="toggleBibtex(this)">BibTeX</button>
               </div>
@@ -2024,10 +2097,8 @@
               <div class="pub-desc">Novel multispectral dataset for automated rice crop growth stage prediction using
                 drone imagery.</div>
               <div class="pub-actions">
-                <a class="pub-action" href="#" target="_blank">Website</a>
                 <a class="pub-action" href="https://ieeexplore.ieee.org/abstract/document/10090062"
                   target="_blank">Paper</a>
-                <a class="pub-action" href="#" target="_blank">Code</a>
                 <button class="pub-action" onclick="toggleAbstract(this)">Abstract</button>
                 <button class="pub-action" onclick="toggleBibtex(this)">BibTeX</button>
               </div>
@@ -2067,12 +2138,12 @@
     </div>
   </div>
 
-  <!-- â•â•â•â•â•â•â•â•â•â• CV â•â•â•â•â•â•â•â•â•â• -->
+  <!-- CV -->
   <div class="page" id="page-cv">
     <div class="page-wrap">
       <h2 class="s-title anim">Curriculum Vitae</h2>
       <div class="s-divider" style="margin-top:.5rem"></div>
-      <a class="cv-dl anim d1" href="data/Dawood_Wasif_April_Resume.pdf" target="_blank"><svg viewBox="0 0 24 24"
+      <a class="cv-dl anim d1" href="data/Dawood_Wasif_CV.pdf" target="_blank"><svg viewBox="0 0 24 24"
           fill="none" stroke="currentColor" stroke-width="2">
           <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
           <polyline points="7 10 12 15 17 10" />
@@ -2088,7 +2159,7 @@
           <div class="edu-card">
             <div class="edu-deg">PhD in Computer Science</div>
             <div class="edu-sch">Virginia Polytechnic Institute and State University</div>
-            <div class="edu-meta">Aug 2024 - Dec 2027 (expected) · GPA: 4.00/4.00</div>
+            <div class="edu-meta">Aug 2024 - May 2027 (expected) · GPA: 4.00/4.00</div>
           </div>
           <div class="edu-card">
             <div class="edu-deg">BS in Computer Science</div>
@@ -2102,6 +2173,14 @@
               <polyline points="16 18 22 12 16 6" />
               <polyline points="8 6 2 12 8 18" />
             </svg>Technical Skills</div>
+          <div class="skills-row">
+            <div class="skills-label">Agentic AI &amp; Post-Training</div>
+            <div class="skills-tags"><span class="skill-tag">SFT</span><span class="skill-tag">DPO</span><span class="skill-tag">RLHF / RLAIF</span><span class="skill-tag">PPO / GRPO</span><span class="skill-tag">Reward &amp; Verifier Design</span><span class="skill-tag">Multi-Agent Orchestration</span></div>
+          </div>
+          <div class="skills-row">
+            <div class="skills-label">Responsible AI</div>
+            <div class="skills-tags"><span class="skill-tag">Federated Learning</span><span class="skill-tag">Differential Privacy</span><span class="skill-tag">Fairness</span><span class="skill-tag">Uncertainty Quantification</span><span class="skill-tag">Explainability</span><span class="skill-tag">Human-in-the-Loop</span></div>
+          </div>
           <div class="skills-row">
             <div class="skills-label">Languages</div>
             <div class="skills-tags"><span class="skill-tag">Python</span><span class="skill-tag">Java</span><span
@@ -2118,7 +2197,7 @@
           <div class="skills-row">
             <div class="skills-label">LLM / AI</div>
             <div class="skills-tags"><span class="skill-tag">LangChain</span><span class="skill-tag">DSPy</span><span
-                class="skill-tag">RLHF</span><span class="skill-tag">FAISS</span><span
+                class="skill-tag">vLLM</span><span class="skill-tag">SGLang</span><span class="skill-tag">FAISS</span><span
                 class="skill-tag">Pinecone</span><span class="skill-tag">MLflow</span><span class="skill-tag">Knowledge
                 Graphs</span></div>
           </div>
@@ -2140,28 +2219,39 @@
           <div class="exp-card">
             <div class="exp-header"><span class="exp-role">Graduate Research Assistant</span><span class="exp-dates">Aug
                 2024 - Present</span></div>
-            <div class="exp-org">Trustworthy Cyberspace Lab (tClab), Virginia Tech , Arlington, VA</div>
+            <div class="exp-org">Trustworthy Cyberspace Lab (tClab), Virginia Tech, Arlington, VA</div>
             <div class="exp-desc">
               <ul>
-                <li>Designed human-in-the-loop RL coordination strategies for Connected Autonomous Vehicle defense,
-                  achieving over 25% efficiency gains in adversarial traffic simulations.</li>
-                <li>Collaborating with U.S. Army Research Laboratory on robust UAV/UGV teaming, improving resilience to
-                  sensor and communication perturbations by up to 80%.</li>
-                <li>Led research on privacy-fairness trade-offs in Federated Learning across various domains.</li>
+                <li>Work on agentic reinforcement learning, including reward and verifier design under sparse signal and
+                  credit assignment over long multi-step rollouts.</li>
+                <li>Post-train and align models with supervised fine-tuning, RLHF, RLAIF, DPO, GRPO, and LoRA.</li>
+                <li>Design evaluations that separate real improvement from noise, leakage, reward hacking, and benchmark
+                  overfitting.</li>
+                <li>Study the communication, memory, and latency costs of distributed learning, with first-author papers
+                  at ICML 2026 and ICLR 2026.</li>
               </ul>
             </div>
           </div>
 
           <div class="exp-card">
-            <div class="exp-header"><span class="exp-role">Research Scientist (Collaborator)</span><span
-                class="exp-dates">Aug 2025 - Present</span></div>
-            <div class="exp-org">Crowdception Inc. , Washington, D.C.</div>
+            <div class="exp-header"><span class="exp-role">Machine Learning Engineering Intern</span><span class="exp-dates">May 2026 - Aug 2026</span></div>
+            <div class="exp-org">Rivian Automotive, Carson, CA</div>
             <div class="exp-desc">
               <ul>
-                <li>Designed cross-platform XR clinical-intelligence stack achieving 95%+ object detection accuracy on
-                  Meta Quest and RayNeo.</li>
-                <li>Architected multi-agent biomedical LLM+VLM workflow for drug discovery on 10k+ compound-target
-                  pairs.</li>
+                <li>Built the evaluation harness for an LLM agent, scoring multi-step trajectories against retrospective ground truth with a second model as judge; now in production for more than twenty engineers.</li>
+                <li>Built Spark and Databricks pipelines over multi-sensor vehicle telemetry with millions of time-stamped records per capture.</li>
+                <li>Wrote production Python services with automated tests and per-request latency and failure monitoring.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-card">
+            <div class="exp-header"><span class="exp-role">Research Scientist</span><span class="exp-dates">Jan 2025 - May 2026</span></div>
+            <div class="exp-org">XRCare.ai, San Diego, CA</div>
+            <div class="exp-desc">
+              <ul>
+                <li>Built volumetric 3D perception on edge hardware under real-time limits, exceeding 95% detection across two device families.</li>
+                <li>Defined the offline and online evaluation protocol for the entire system.</li>
               </ul>
             </div>
           </div>
@@ -2169,7 +2259,7 @@
           <div class="exp-card">
             <div class="exp-header"><span class="exp-role">Machine Learning Engineer</span><span class="exp-dates">Jul
                 2023 - Aug 2024</span></div>
-            <div class="exp-org">DCube Tech , Seattle, WA</div>
+            <div class="exp-org">DCube Tech, Seattle, WA</div>
             <div class="exp-desc">
               <ul>
                 <li>Implemented scalable LLM inference optimization (quantization + LoRA), achieving 45% lower latency
@@ -2185,7 +2275,7 @@
           <div class="exp-card">
             <div class="exp-header"><span class="exp-role">DAAD Research Fellow</span><span class="exp-dates">Jun - Dec
                 2022</span></div>
-            <div class="exp-org">Technical University of Munich (TUM) , Munich, Germany</div>
+            <div class="exp-org">Technical University of Munich (TUM), Munich, Germany</div>
             <div class="exp-desc">
               <ul>
                 <li>Uncertainty quantification in remote sensing at the Chair of Data Science in Earth Observation under
@@ -2198,7 +2288,7 @@
     </div>
   </div>
 
-  <!-- â•â•â•â•â•â•â•â•â•â• SERVICE â•â•â•â•â•â•â•â•â•â• -->
+  <!-- SERVICE -->
   <div class="page" id="page-service">
     <div class="page-wrap">
       <h2 class="s-title anim">Academic Service</h2>
@@ -2211,12 +2301,22 @@
               <path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z" />
             </svg>Conference Reviewer</div>
           <ul class="svc-list">
+            <li class="svc-item"><span class="sv">ICML</span><span class="sy">2026, 2027</span></li>
+            <li class="svc-item"><span class="sv">ICLR</span><span class="sy">2027</span></li>
+            <li class="svc-item"><span class="sv">AAAI</span><span class="sy">2027</span></li>
+            <li class="svc-item"><span class="sv">AAMAS</span><span class="sy">2027</span></li>
             <li class="svc-item"><span class="sv">NeurIPS</span><span class="sy">2026</span></li>
-            <li class="svc-item"><span class="sv">ICML</span><span class="sy">2026</span></li>
             <li class="svc-item"><span class="sv">ICRA</span><span class="sy">2026</span></li>
             <li class="svc-item"><span class="sv">IROS</span><span class="sy">2026</span></li>
             <li class="svc-item"><span class="sv">ICDM</span><span class="sy">2026</span></li>
             <li class="svc-item"><span class="sv">IEEE BigData</span><span class="sy">2025</span></li>
+          </ul>
+          <div class="svc-bt" style="margin-top:1.75rem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 016.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" />
+            </svg>Journal Reviewer</div>
+          <ul class="svc-list">
+            <li class="svc-item"><span class="sv">IEEE Transactions on Services Computing</span><span class="sy">2026</span></li>
           </ul>
         </div>
         <div class="svc-block">
@@ -2224,10 +2324,28 @@
               <circle cx="12" cy="8" r="7" />
               <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
             </svg>Awards &amp; Honors</div>
-          <div class="award-card"><span class="award-icon">🎓</span>
+          <div class="award-card"><span class="award-icon">🍎</span>
             <div>
-              <div class="award-t">DAAD Research Fellowship</div>
-              <div class="award-m">Technical University of Munich · 2022</div>
+              <div class="award-t">Outstanding Teaching Award</div>
+              <div class="award-m">Virginia Tech Institute for Advanced Computing · 2026</div>
+            </div>
+          </div>
+          <div class="award-card"><span class="award-icon">⭐</span>
+            <div>
+              <div class="award-t">NeurIPS Top Reviewer</div>
+              <div class="award-m">NeurIPS 2026</div>
+            </div>
+          </div>
+          <div class="award-card"><span class="award-icon">🏅</span>
+            <div>
+              <div class="award-t">ICML Gold Reviewer</div>
+              <div class="award-m">ICML 2026</div>
+            </div>
+          </div>
+          <div class="award-card"><span class="award-icon">🥇</span>
+            <div>
+              <div class="award-t">First Place, Privacy Track</div>
+              <div class="award-m">Hack49 Global · 2024</div>
             </div>
           </div>
           <div class="award-card"><span class="award-icon">🏆</span>
@@ -2236,10 +2354,10 @@
               <div class="award-m">MakeUC Hackathon, IEEE @ University of Cincinnati · 2024</div>
             </div>
           </div>
-          <div class="award-card"><span class="award-icon">🏅</span>
+          <div class="award-card"><span class="award-icon">🎓</span>
             <div>
-              <div class="award-t">ICML Gold Reviewer</div>
-              <div class="award-m">ICML 2026 · Gold Reviewer</div>
+              <div class="award-t">DAAD Research Fellowship</div>
+              <div class="award-m">Technical University of Munich · 2022</div>
             </div>
           </div>
           <div class="award-card"><span class="award-icon">🌟</span>
@@ -2258,15 +2376,20 @@
             <line x1="12" y1="19" x2="12" y2="23" />
             <line x1="8" y1="23" x2="16" y2="23" />
           </svg>Talks &amp; Presentations</div>
-        <div class="talk-card"><span class="talk-type">INVITED TALK</span>
-          <div class="talk-tt">Human-in-the-Loop for Shared and Secure Autonomy</div>
-          <div class="talk-vt">UxS and Data Technical Exchange Meeting, U.S. Army Research Laboratory, Adelphi, MD</div>
-          <div class="talk-dt">January 22, 2026</div>
+        <div class="talk-card"><span class="talk-type">GUEST LECTURE</span>
+          <div class="talk-tt">Federated Learning Security: Fairness, Privacy, and Utility Trade-offs</div>
+          <div class="talk-vt">CS/ECE 5584 Network Security, Virginia Tech</div>
+          <div class="talk-dt">November 2026</div>
         </div>
         <div class="talk-card"><span class="talk-type">RESEARCH TALK</span>
           <div class="talk-tt">RESFL: Uncertainty-Aware Responsible Federated Learning</div>
           <div class="talk-vt">ACM CAPWIC 2026, Virginia Tech IAC, Alexandria, VA</div>
           <div class="talk-dt">March 28, 2026</div>
+        </div>
+        <div class="talk-card"><span class="talk-type">INVITED TALK</span>
+          <div class="talk-tt">Human-in-the-Loop for Shared and Secure Autonomy</div>
+          <div class="talk-vt">UxS and Data Technical Exchange Meeting, U.S. Army Research Laboratory, Adelphi, MD</div>
+          <div class="talk-dt">January 22, 2026</div>
         </div>
         <div class="talk-card"><span class="talk-type">POSTER</span>
           <div class="talk-tt">Privacy-Fairness-Accuracy Trade-offs in Federated Learning</div>
@@ -2289,22 +2412,22 @@
           <div class="tch-card">
             <div class="tch-code">CS 2506</div>
             <div class="tch-name">Computer Organization</div>
-            <div class="tch-role">Graduate TA , Virginia Tech</div>
+            <div class="tch-role">Graduate TA, Virginia Tech</div>
           </div>
           <div class="tch-card">
             <div class="tch-code">CS 5024</div>
             <div class="tch-name">Ethics &amp; Professionalism in CS</div>
-            <div class="tch-role">Graduate TA , Virginia Tech</div>
+            <div class="tch-role">Graduate TA, Virginia Tech</div>
           </div>
           <div class="tch-card">
             <div class="tch-code">CS 5614</div>
             <div class="tch-name">Database Management Systems</div>
-            <div class="tch-role">Graduate TA , Virginia Tech</div>
+            <div class="tch-role">Graduate TA, Virginia Tech</div>
           </div>
           <div class="tch-card">
             <div class="tch-code">Summer Camps</div>
             <div class="tch-name">Python, AI &amp; ML Instruction</div>
-            <div class="tch-role">iD Tech , Amazon HQ, GMU, Marymount</div>
+            <div class="tch-role">iD Tech, Amazon HQ, GMU, Marymount</div>
           </div>
         </div>
       </div>
@@ -2342,11 +2465,7 @@
       document.querySelector('.sun-i').style.display = d ? 'none' : 'block';
       document.querySelector('.moon-i').style.display = d ? 'block' : 'none';
     }
-    (function () {
-      var s = localStorage.getItem('theme');
-      if (s === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-      document.addEventListener('DOMContentLoaded', upIcon);
-    })();
+    document.addEventListener('DOMContentLoaded', upIcon);
 
     function toggleAbstract(button) {
       const cardBody = button.closest('.pub-card').querySelector('.pub-actions').parentElement;

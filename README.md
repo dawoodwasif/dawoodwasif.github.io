@@ -6,12 +6,12 @@ Source code for my personal portfolio/academic website.
 You can visit the live version at [dawoodwasif.github.io](https://dawoodwasif.github.io).
 
 ## 🚀 About
-I am a Ph.D. student in Computer Science at **Virginia Tech**, advised by **Dr. Jin-Hee Cho** in the **Trustworthy Cyberspace Lab**. My research focuses on:
-- **Responsible and Secure AI**
-- **Federated Learning**
-- **Human-in-the-Loop Reinforcement Learning**
-- **Uncertainty-Aware Decision-Making**
-- **Multi-Agent LLM Systems**
+I am a Ph.D. candidate in Computer Science at **Virginia Tech**, advised by **Dr. Jin-Hee Cho** in the **Trustworthy Cyberspace Lab**. My research focuses on **Responsible AI across the autonomy spectrum**, including:
+- **Foundation Models and LLMs/VLMs**
+- **AI Agents and Multi-Agent Systems**
+- **Adaptive AI Oversight and Human–AI Teaming**
+- **Reinforcement Learning**
+- **Federated Learning and Trustworthy ML**
 
 ## 🛠️ Project Structure
 - `index.html`: The main landing page.
